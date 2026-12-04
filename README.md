@@ -1,6 +1,6 @@
 # Minecraft Agent Skills
 
-13 skills for Minecraft mods, plugins, datapacks, art, and server administration.
+14 skills for Minecraft mods, plugins, datapacks, art, and server administration.
 Supports Minecraft 26.x, with examples for 1.21.x and Forge 1.20.1.
 Use the skill folders directly or install the Codex or Claude Code plugin.
 
@@ -52,6 +52,7 @@ In Antigravity CLI, use `/skills` to confirm discovery and
 | `minecraft-multiloader` | Architectury projects targeting NeoForge and Fabric |
 | `minecraft-testing` | JUnit, MockBukkit, and GameTests |
 | `minecraft-ci-release` | GitHub Actions and Modrinth/CurseForge releases |
+| `minecraft-structure-templates` | Structure templates generated from code, placed as jigsaw structures |
 | `minecraft-world-generation` | Biomes, dimensions, structures, and features |
 | `minecraft-resource-pack` | Textures, models, sounds, fonts, and shaders |
 | `minecraft-imagegen` | Pack art, concepts, thumbnails, and UI mockups |
