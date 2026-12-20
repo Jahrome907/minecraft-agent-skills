@@ -47,7 +47,7 @@ loom_version=<project pin>
 Pin `architectury_version`, the Architectury plugin version, and `loom_version`
 from the same generated or known-working project line.
 
-For a new Minecraft 26.3 / Java 25 project, use the official
+For a new Minecraft 26.x / Java 25 project, use the official
 [Architectury setup guide](https://docs.architectury.dev/api/getting-started/setup/)
 and choose the exact target in the template generator. Architectury API 22 is the
 26.3 line and uses `dev.architectury.loom-no-remap`. Keep the generated Gradle

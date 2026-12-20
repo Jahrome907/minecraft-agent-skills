@@ -34,6 +34,12 @@ the bundled validator and test in-game when available.
 | 26.1              | `min_format: [101, 1]`, `max_format: [101, 1]` |
 | 26.2              | `min_format: [107, 1]`, `max_format: [107, 1]` |
 | 26.3              | `min_format: [121, 0]`, `max_format: [121, 0]` |
+| 26.4 / 26.4.1     | `min_format: [129, 0]`, `max_format: [129, 0]` |
+
+For [26.4](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4), check the load log and exercise changed functions.
+Recursive references and missing context values can block loading or command
+compilation. A successful reload alone can miss warnings in loot tables,
+predicates and advancement triggers.
 
 Use `pack_format` for a legacy-only target through data pack format 81. Starting
 with data pack format 82 in 1.21.9, define both explicit `min_format` and
@@ -143,13 +149,13 @@ boundary. Mojang requires the retained legacy fields for this range.
 }
 ```
 
-### 26.3
+### 26.4 and 26.4.1
 
 ```json
 {
   "pack": {
-    "min_format": [121, 0],
-    "max_format": [121, 0],
+    "min_format": [129, 0],
+    "max_format": [129, 0],
     "description": "My Custom Datapack v1.0"
   }
 }

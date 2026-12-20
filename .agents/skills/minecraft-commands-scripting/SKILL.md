@@ -12,6 +12,11 @@ In [26.3](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3),
 `/item replace` maps source slots to destinations once; use `/item fill` to
 repeat items or `/item override` to clear unmatched slots.
 
+In [26.4](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4), `/fillbiome` works at block precision.
+Check existing region boundaries and reject time arguments above 2,147,483,647
+ticks. Tools that parse command reports must read argument details from the
+nested `argument` field.
+
 ## Command Syntax Conventions
 
 - `<required>` — required argument

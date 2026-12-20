@@ -27,6 +27,11 @@ non-remapping Loom path and official names; NeoForge 26.x should start from the
 current NeoForge generator. The detailed API references cover legacy 1.21.x
 examples unless a section explicitly says 26.x.
 
+For [Fabric 26.4](https://fabricmc.net/2026/12/08/264.html), check the project's
+Loom and Gradle versions together. Replace removed renderer registries with
+vanilla `BlockEntityRenderers` and `EntityRenderers`. Check for old
+`PoiHelper` calls and migrate them to `PoiTypes.register`.
+
 For a 26.2 to 26.3 port, check the [NeoForge migration primer](https://docs.neoforged.net/primer/docs/26.3/)
 or [Fabric 26.3 notes](https://fabricmc.net/2026/09/15/263.html) for the APIs the
 mod uses. Check input and window hooks for the SDL3 transition, and look up

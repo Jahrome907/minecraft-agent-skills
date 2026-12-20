@@ -120,6 +120,12 @@ placement in `underground_ores`.
 The version-labeled 1.21.5 biome and dimension examples are in
 [legacy 1.21 JSON patterns](references/legacy-1.21-worldgen-json.md).
 
+For [26.4](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4), keep biome feature placements within the
+3 by 3 chunk area around the origin chunk. Check the possible positions of
+every modifier. The `cuboid` modifier now takes actual sizes, so a value of 2
+spans two blocks. Check multi-noise biome ranges for complete overlap at
+the same offset.
+
 ## 26.3 feature pattern
 
 This berry-bush example follows the 26.3 vanilla data. Keep older packs on

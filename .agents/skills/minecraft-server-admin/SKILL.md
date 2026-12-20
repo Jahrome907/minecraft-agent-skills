@@ -391,6 +391,11 @@ max-tick-time=60000
 enable-rcon=false
 ```
 
+For [26.4](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4), an `allowed-connection-ids` mismatch
+can block both server discovery and login. Check the connection ID and proxy
+forwarding before editing the whitelist. Keep secrets out of the server address
+and treat `status-contact-details` as public.
+
 On a fresh Java 26.3 server, `white-list` defaults to `true`. If a player cannot
 join, check the active allowlist and the intended access policy before changing
 it. For 26.3 automation that watches server logs, verify its event triggers in
@@ -433,7 +438,7 @@ services:
     restart: unless-stopped
 ```
 
-This Docker example targets current Paper 26.3 and Java 25. Re-check plugin
+This Docker example targets Paper 26.3 and Java 25. Re-check plugin
 compatibility and take a restorable backup before changing an existing server's
 Minecraft or Java line.
 

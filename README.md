@@ -64,23 +64,28 @@ In Antigravity CLI, use `/skills` to confirm discovery and
 Describe the task and Minecraft version. For example:
 
 - "Fix this Paper 1.21.11 command without upgrading the server."
-- "Add a 26.3 datapack recipe and verify its files."
+- "Add a 26.4.1 datapack recipe, run its validator and flag any in-game checks left."
 - "Review this Velocity configuration and suggest changes."
 
 The agent reads the relevant skill and uses your project's version settings.
-Select the model and reasoning level in your coding agent.
+Select the model and reasoning level in your coding agent. In Codex, choose
+GPT-6.3 Astra in the composer or with `/model` when available. For example,
+start the CLI in your Minecraft project with `codex -m gpt-6.3-astra`. The
+skills inherit the session model and leave account defaults unchanged.
 
 | Coding agent | Current model examples |
 | --- | --- |
-| Codex | [GPT-6.2 Sol and GPT-6.2 Astra](https://developers.openai.com/api/docs/guides/model-selection) |
+| Codex | [GPT-6.3 Astra and GPT-6.2 Sol](https://learn.chatgpt.com/docs/models) |
 | Claude Code | [Claude Opus 5.5 and Claude Fable 5.2](https://platform.claude.com/docs/en/models/overview) |
 | Google Antigravity | [Gemini 4 Neon](https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/) |
 
 Bundled validators check file structure and common mistakes. Test builds and
 in-game behavior in your Minecraft project.
-Minecraft 26.3 / Java 25 is the current stable baseline. See the
-[November 2026 review](docs/skill-audit-2026-11.md) for sources and validation
-limits.
+For new vanilla Java projects, check [26.4.1](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1)
+and the [26.4 technical changes](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4).
+Keep existing pins. The [26.3 examples](docs/skill-audit-2026-11.md) target
+specific platform builds. Verify loader, server, and plugin support before
+changing those versions.
 
 ## Maintaining the bundle
 
