@@ -8,6 +8,8 @@ FAIL='[FAIL]'
 ROOT='.'
 STRICT=0
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# MSYS can leave paths with apostrophes untranslated for native Node.
+if [[ "$OSTYPE" == msys* ]]; then SCRIPT_DIR="$(cygpath -m "$SCRIPT_DIR")"; fi
 YAML_MODULE="$SCRIPT_DIR/vendor/js-yaml.min.cjs"
 
 while [[ $# -gt 0 ]]; do
