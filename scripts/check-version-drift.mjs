@@ -85,10 +85,11 @@ const checks = [
       /1\.21\.11\s+\| `min_format: \[94, 1\]`, `max_format: \[94, 1\]`/,
       /1\.21\.9 \/ 1\.21\.10\s+\| `min_format: \[88, 0\]`, `max_format: \[88, 0\]`/,
       /26\.3\s+\| `min_format: \[121, 0\]`, `max_format: \[121, 0\]`/,
+      /26\.4 \/ 26\.4\.1\s+\| `min_format: \[129, 0\]`, `max_format: \[129, 0\]`/,
       /"min_format": \[94, 1\]/,
       /"max_format": \[94, 1\]/,
-      /"min_format": \[121, 0\]/,
-      /"max_format": \[121, 0\]/
+      /"min_format": \[129, 0\]/,
+      /"max_format": \[129, 0\]/
     ],
     forbidden: [
       /"min_format": 94\.1/,
@@ -101,10 +102,11 @@ const checks = [
       /1\.21\.9 \/ 1\.21\.10\s+\| `min_format: \[69, 0\]`, `max_format: \[69, 0\]`/,
       /1\.21\.11\s+\| `min_format: \[75, 0\]`, `max_format: \[75, 0\]`/,
       /26\.3\s+\| `min_format: \[97, 1\]`, `max_format: \[97, 1\]`/,
+      /26\.4 \/ 26\.4\.1\s+\| `min_format: \[104, 0\]`, `max_format: \[104, 0\]`/,
       /"min_format": \[75, 0\]/,
       /"max_format": \[75, 0\]/,
-      /"min_format": \[97, 1\]/,
-      /"max_format": \[97, 1\]/
+      /"min_format": \[104, 0\]/,
+      /"max_format": \[104, 0\]/
     ],
     forbidden: [
       /"min_format": 75\.0/,

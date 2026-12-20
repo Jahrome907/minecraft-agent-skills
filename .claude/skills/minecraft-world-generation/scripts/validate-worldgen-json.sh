@@ -55,6 +55,8 @@ done
 
 if ! command -v jq >/dev/null 2>&1; then
   SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+  # MSYS can leave paths with apostrophes untranslated for native Node.
+  if [[ "$OSTYPE" == msys* ]]; then SCRIPT_DIR="$(cygpath -m "$SCRIPT_DIR")"; fi
   JQ_SHIM="$SCRIPT_DIR/jq-shim.mjs"
   if command -v node >/dev/null 2>&1 && [[ -f "$JQ_SHIM" ]]; then
     jq() {

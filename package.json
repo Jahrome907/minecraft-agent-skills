@@ -1,7 +1,7 @@
 {
   "name": "minecraft-agent-skills",
   "private": true,
-  "version": "2.6.0",
+  "version": "2.6.1",
   "type": "module",
   "scripts": {
     "audit:skills": "node ./scripts/audit-skills.mjs",
@@ -21,10 +21,13 @@
   },
   "overrides": {
     "picomatch": "2.3.2",
-    "js-yaml": "5.4.0"
+    "js-yaml": "5.4.1",
+    "micromark-extension-math": {
+      "katex": "0.18.2"
+    }
   },
   "devDependencies": {
-    "js-yaml": "5.4.0",
-    "markdownlint-cli2": "0.23.2"
+    "js-yaml": "5.4.1",
+    "markdownlint-cli2": "0.25.0"
   }
 }

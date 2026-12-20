@@ -33,6 +33,11 @@ loader is required for those vanilla assets.
 | 26.1              | `min_format: [84, 0]`, `max_format: [84, 0]` |
 | 26.2              | `min_format: [88, 0]`, `max_format: [88, 0]` |
 | 26.3              | `min_format: [97, 1]`, `max_format: [97, 1]` |
+| 26.4 / 26.4.1     | `min_format: [104, 0]`, `max_format: [104, 0]` |
+
+In [26.4](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4), language keys starting with
+`menu.custom_options` or `menu.custom_screen_info` cannot be overridden.
+Check renamed sprites against the target client assets before debugging paths.
 
 Use legacy `pack_format` only for resource formats below 65 (through 1.21.8).
 Resource format 65 and later require both `min_format` and `max_format`; use
@@ -127,13 +132,13 @@ adding them.
 }
 ```
 
-### 26.3
+### 26.4 and 26.4.1
 
 ```json
 {
   "pack": {
-    "min_format": [97, 1],
-    "max_format": [97, 1],
+    "min_format": [104, 0],
+    "max_format": [104, 0],
     "description": "My Custom Resource Pack v1.0"
   }
 }
