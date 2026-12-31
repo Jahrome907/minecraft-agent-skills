@@ -1,6 +1,6 @@
 # Minecraft Agent Skills
 
-13 skills for Minecraft mods, plugins, datapacks, art, and server administration.
+14 skills for Minecraft mods, plugins, datapacks, art, survival AI, and server administration.
 Supports Minecraft 26.x, with examples for 1.21.x and Forge 1.20.1.
 Use the skill folders directly or install the Codex or Claude Code plugin.
 
@@ -58,6 +58,7 @@ In Antigravity CLI, use `/skills` to confirm discovery and
 | `minecraft-server-admin` | Hosting, tuning, backups, proxies, and operations |
 | `minecraft-worldedit-ops` | Safe WorldEdit selections, schematics, and brushes |
 | `minecraft-essentials-ops` | EssentialsX configuration, moderation, and economy |
+| `minecraft-survival-ai` | Autonomous survival bot mechanics, pathfinding, and Game-AI patterns |
 
 ## Usage
 
